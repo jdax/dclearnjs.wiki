@@ -19,3 +19,16 @@ Library: You ask the library to help you do a specific task by calling it.
 - (A few) Framework Comparisons https://www.airpair.com/js/javascript-framework-comparison
 - 2 Libraries and a Framework for 2015 http://www.sitepoint.com/3-javascript-libraries-keep-eye-2015/
 - Very simple example of Angular http://codepen.io/martinwolf/pen/LmpeH
+
+## Links to Frameworks & Libraries discussed at the Meetup
+
+- Node (framework): https://nodejs.org/
+- NodeSchool (lots 'o tutorials): http://nodeschool.io/
+- React (library for UI): http://facebook.github.io/react/index.html
+- Firebase (data storage & backend support): https://www.firebase.com/
+- Vue (Library): http://vuejs.org/
+- D3 (Data Visualization): http://d3js.org/
+- C3 (Data Visualization): http://c3js.org/
+- Meteor (Framework): https://www.meteor.com/install
+- Mean (Full Stack JS - Mongo DB, Express, Angular, Node): http://mean.io/#!/
+- Yeoman (Kickstart Projects quickly): http://yeoman.io/
