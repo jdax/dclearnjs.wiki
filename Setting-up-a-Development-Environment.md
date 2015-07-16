@@ -36,7 +36,13 @@ If you don't want to work in the browser, you can use the Terminal your computer
 
 ## Atom
 
-Atom is a free text editor that was created by the engineers at GitHub, they say it is "hackable" since you can download the source code and add to it if you would like. Currently it is only available on Mac's, although Window's and Linux versions are said to be coming. 
+[Atom](https://atom.io/) is a free text editor that was created by the engineers at GitHub, they say it is "hackable" since you can download the source code and add to it if you would like. Currently it is only available on Mac's, although Window's and Linux versions are said to be coming. 
 
-## Sublime Text
+## Sublime Text  
+
+
+
+## VIM
+
+## Emacs
 
