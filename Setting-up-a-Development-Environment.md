@@ -24,9 +24,19 @@ Like JSFiddle, [Codepen](http://codepen.io/) allows you to write your code in th
 
 # The Terminal 
 
+The Terminal (Or PowerShell or cmd in Windows) is an operating system without all the buttons. What you usually use to navigate a computer is called a "graphical user interface" or GUI. The GUI is the buttons on your desktop, the visual installation wizards, and the folders you see in your desktop. Using the Terminal,  you can type commands in and install, edit, or create new documents. Using the Terminal can let you quickly navigate your computer completely by keyboard. It's usually pretty safe, too. A single typo won't completely destroy everything, and as long as you stay away from "sudo" unless you really need to, almost everything is reversible. 
+
 ## Basic Commands
 
+## Getting some basic things installed
+
 # Git and GitHub
+
+One powerful command line tool is 'git.' You know that school project or that work project where multiple people were involved? You had Project_draft_1 ... Project_draft_10 but then you also had Project_FINAL, and then you had Project_FINAL_2, and soon you had Project_FINAL_FINAL, but before long you also had Project_FINAL_FINAL_FOR_REAL and it became a nightmare from a hell dimension because Laura was working from Project_FINAL_FINAL and Juan was working from Project_FINAL_FINAL_FOR_REAL and merging those two together was gonna be difficult. 
+
+This is what git is for. Git is version control software to help manage this problem. You have a 'master' branch, where all the code you really like goes. You can then create branches to work on code that isn't quite finished or ready yet. If you are working alone, you can create branches for new feature or things you want to try out. You can do this in groups, too. Or, you can each have your own branch to work on your own set of things. Once the code is to a point where you want to merge it into master, you can do a merge and it will either automatically merge it, or if there are conflicts, it will tell you which lines have conflicts, and let you decide which version you want to keep or discard. Everything you commit to the git repository is saved, so you can reset to an earlier part of the repository. It's kind of like track changes in Word. 
+
+GitHub is a place to keep your projects on the web. You can 'push' your code up or 'pull' code down. A lot of teams use Github as a way of keeping all the code straight. You work on a branch, push it to Github, and then a team member can pull that branch down from Github. It also provides a way to graphically manage merges with it's pull request feature, and other graphical user interface niceties. You can create a wiki for your project with instructions on how to get set up, and use the issue tracker to discuss what you want to work on next or track bugs you are currently encountering. 
 
 ## Version Control
 
@@ -45,4 +55,3 @@ If you don't want to work in the browser, you can use the Terminal your computer
 ## VIM
 
 ## Emacs
-
