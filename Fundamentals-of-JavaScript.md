@@ -98,9 +98,9 @@ You can call a variable later to access the value inside of it.
 ### Functions
 Functions are bits of reusable code you can call later in a program.   
 
-function myFunction(parameter1, parameter2) {
-	return parameter1 + parameter2
-};
+function myFunction(parameter1, parameter2) {  
+	return parameter1 + parameter2  
+};  
 
 You start the function by denoting it’s a function, then you give it a name, using the same naming convention you used in naming variables. Inside of the the parenthesis you would put parameters, or arguments. This is something you might want to pass to the code late. Inside of the curly braces you want to put the code you want to be able to do. You end by adding a semicolon, which tells it you have ended your statement, it’s like a period at the end of a sentence in English Later you can call the function with the parameters you want to pass it, and it will execute it.  
 
