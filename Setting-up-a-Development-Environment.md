@@ -28,7 +28,22 @@ The Terminal (Or PowerShell or cmd in Windows) is an operating system without al
 
 ## Basic Commands
 
-If you are on Mac you can find the terminal by using command + spacebar to get the spotlight, then typing in Terminal. If you are on a Linux system, you can search for Terminal, it should come already installed. 
+If you are on Mac you can find the terminal by using command + spacebar to get the spotlight, then typing in Terminal. If you are on a Linux system, you can search for Terminal, it should come already installed. Once you've opened it, it should have you in your home directory.  
+
+The first command you want to know is "ls" which is the command you use to list the files in the directory you are currently in.  Some files are hidden files, these are system files or otherwise important files that you do not want showing up in the GUI and accidentally deleting. You can see these by using "ls -a" for list all. The -a is called a flag. Most commands can take a variety of flags that modify the way in which they behave. 
+
+Once you know which files or sub directories are in there, you can also create them. You want do use "mkdir (directory_name)" to make a new folder. If I wanted to make a folder for my cat pictures, I could type mkdir cat_photos into the command line. 
+
+If you want to make a file, you use the "touch" command. So if I wanted to make a JavaScript file to write a program for cats, I could write in the command line "touch catscript.js"!
+
+So how do you open that JavaScript file? You can set custom commands in your bash profile, or there should be some added when you install certain software. For example, if you use the Sublime text editor, you can type "subl catscript.js" and it will open Sublime with catscript.js. If you have a whole directory of files you want to open at once, you can use . which means "all". Typing "subl ." in the directory you want to open will open all of the folders and files in that directory. 
+
+Sometimes you have to move around your computer though. You can find out where you currently are by typing pwd, which stands for present working directory. If you want to change, you type "cd Directory/I/Want/To/Move/To". You can type the first letter or two and then use the tab key to cycle through the directories and use the tab-complete. The ~ is automatically set as your home directory, so typing cd ~ will take you back to the root. 
+
+The Terminal is pretty powerful, and there are a lot more helpful commands to know. For more in depth, I recommend [Learn Command Line The Hard Way](http://cli.learncodethehardway.org/book/).
+
+
+## Bash Profile
 
 ## Getting some basic things installed
 
@@ -85,3 +100,5 @@ If you don't want to work in the browser, you can use the Terminal your computer
 ## VIM
 
 ## Emacs
+
+
