@@ -28,7 +28,13 @@ The Terminal (Or PowerShell or cmd in Windows) is an operating system without al
 
 ## Basic Commands
 
+If you are on Mac you can find the terminal by using command + spacebar to get the spotlight, then typing in Terminal. If you are on a Linux system, you can search for Terminal, it should come already installed. 
+
 ## Getting some basic things installed
+
+JS Runtime
+npm
+curl
 
 # Git and GitHub
 
@@ -38,7 +44,32 @@ This is what git is for. Git is version control software to help manage this pro
 
 GitHub is a place to keep your projects on the web. You can 'push' your code up or 'pull' code down. A lot of teams use Github as a way of keeping all the code straight. You work on a branch, push it to Github, and then a team member can pull that branch down from Github. It also provides a way to graphically manage merges with it's pull request feature, and other graphical user interface niceties. You can create a wiki for your project with instructions on how to get set up, and use the issue tracker to discuss what you want to work on next or track bugs you are currently encountering. 
 
-## Version Control
+## Git CLI
+
+If you would like to use the command line to manage your git, here are a set of basic commands to get you started. There are some GUI programs for managing git, for example, [GitX](http://gitx.frim.nl/) for OSX or [GitEye](http://www.collab.net/products/giteye) for Mac, Windows, and Linux. 
+
+_git init_  
+
+git init sets up the current directory as a git repository. If you create a folder to start your project in, you'll want to run this at the start. It will create a .file (dot file, or a file that is only visibile in the terminal) that will track your changes and commits and branches. 
+
+_git clone {   }_
+
+clone a repository to your local machine. Using the git clone sha address in GitHub will clone the repo, initialize it, and automatically set it as a remote. If there is a repo you want to collab on, you can clone the repo directly, or fork it in github the clone the repo that is in your profile.
+
+
+
+_git push (origin/upstream) (staging/master/branch_name)_
+
+Push code to a remote repository. 
+
+_git pull (origin/upstream) (staging/master/branch_name)_
+
+
+_git remote_
+_git checkout_
+_git add_
+_git commit_
+_git merge_
 
 # Downloading a Text Editor
 
@@ -49,7 +80,6 @@ If you don't want to work in the browser, you can use the Terminal your computer
 [Atom](https://atom.io/) is a free text editor that was created by the engineers at GitHub, they say it is "hackable" since you can download the source code and add to it if you would like. Currently it is only available on Mac's, although Window's and Linux versions are said to be coming. 
 
 ## Sublime Text  
-
 
 
 ## VIM
